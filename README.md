@@ -22,7 +22,7 @@ Bank Marketing Prediction is a Machine Learning project that predicts whether a 
 - Matplotlib
 - Seaborn
 - Scikit-learn
-- Gradient Boosting
+- adaboost
 - Streamlit
 
 ## ⚙️ Project Workflow
@@ -37,7 +37,7 @@ Bank Marketing Prediction is a Machine Learning project that predicts whether a 
 9. Prediction
 
 ## 🤖 Machine Learning Algorithm
-**Gradient Boosting Classifier**
+**adaboost Classifier**
 
 ## 📊 Model Evaluation
 - Accuracy
